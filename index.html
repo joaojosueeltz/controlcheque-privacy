@@ -23,13 +23,15 @@
 
   <h1>Política de Privacidade</h1>
   <p><strong>Aplicativo:</strong> Controle de Cheques<br>
-     <strong>Última atualização:</strong> 19 de março de 2026</p>
+     <strong>Última atualização:</strong> 21 de dezembro de 2026</p>
 
   <h2>1. Informações coletadas</h2>
   <p>O aplicativo coleta apenas as informações fornecidas diretamente por você:</p>
   <ul>
     <li>Nome de usuário e senha (para autenticação)</li>
     <li>Dados de cheques inseridos manualmente (nome do emissor, valor, data, número do cheque)</li>
+    <li>Identificador de notificações do aparelho (token push), caso você permita o envio de notificações</li>
+    <li>Situação da sua assinatura (ativa, em teste grátis ou expirada e a data de vencimento)</li>
   </ul>
 
   <h2>2. Como as informações são usadas</h2>
@@ -37,20 +39,22 @@
   <ul>
     <li>Autenticar o acesso ao aplicativo</li>
     <li>Armazenar e exibir seus registros de cheques</li>
-    <li>Enviar lembretes via Telegram sobre datas de depósito e compensação</li>
+    <li>Enviar notificações push com lembretes sobre datas de depósito e compensação</li>
+    <li>Liberar o acesso de acordo com a sua assinatura</li>
   </ul>
 
   <h2>3. Armazenamento dos dados</h2>
-  <p>Os dados são armazenados em servidor próprio do desenvolvedor. Não são compartilhados com terceiros, exceto o serviço Telegram (usado apenas para envio de notificações configuradas pelo próprio usuário).</p>
+  <p>Os dados são armazenados em servidor próprio do desenvolvedor. Não são compartilhados com terceiros, exceto os serviços de entrega de notificações (Expo, Apple Push Notification Service e Firebase Cloud Messaging), que recebem apenas o identificador de notificações do aparelho e o texto do lembrete. O identificador é removido ao sair da conta ou ao excluí-la.</p>
+  <p><strong>Pagamentos:</strong> a assinatura é cobrada e processada pela Apple (App Store) ou pelo Google (Google Play). O desenvolvedor não recebe nem armazena dados de cartão ou de pagamento. Para verificar a assinatura usamos o serviço RevenueCat, que recebe o seu nome de usuário do aplicativo e os dados da compra informados pela loja (produto, datas e situação da assinatura).</p>
 
   <h2>4. Segurança</h2>
   <p>A comunicação entre o aplicativo e o servidor é realizada via HTTPS. Senhas não são armazenadas em texto puro.</p>
 
   <h2>5. Exclusão de dados</h2>
-  <p>Você pode excluir sua conta e todos os dados associados diretamente pelo aplicativo, na tela de configurações da conta. Após a exclusão, os dados são removidos permanentemente do servidor.</p>
+  <p>Você pode excluir sua conta e todos os dados associados diretamente pelo aplicativo, na tela de configurações da conta. Após a exclusão, os dados são removidos permanentemente do servidor. Excluir a conta não cancela a assinatura: o cancelamento é feito nas configurações de assinaturas da App Store ou do Google Play.</p>
 
   <h2>6. Contato</h2>
-  <p>Dúvidas sobre esta política podem ser enviadas para: <strong>sie.escolasegura@gmail.com</strong></p>
+  <p>Dúvidas sobre esta política podem ser enviadas para: <strong>joaojosueeltz@gmail.com</strong></p>
 
   <footer>
     <p>Esta política se aplica ao aplicativo Controle de Cheques disponível na App Store.</p>
